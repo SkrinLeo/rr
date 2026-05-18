@@ -1,0 +1,12 @@
+<svg width="120" height="90" viewBox="0 0 120 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGrad" x1="0" y1="0" x2="120" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B0000"/>
+      <stop offset="100%" stop-color="#CC0000"/>
+    </linearGradient>
+  </defs>
+  <rect width="116" height="70" rx="18" fill="url(#logoGrad)" opacity="0.9"/>
+  <path d="M58 12 L78 22 L78 42 C78 52 68 60 58 64 C48 60 38 52 38 42 L38 22 Z" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+  <path d="M52 35 L56 39 L66 29" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="58" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" font-style="italic" fill="#4A0000">Adventure</text>
+</svg>
